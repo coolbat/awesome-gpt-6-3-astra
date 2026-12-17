@@ -12789,5 +12789,17 @@
     "author": "@rahullsharmahq",
     "video_type": "video",
     "notes": "Scene recreation."
+  },
+  {
+    "demo_url": "https://ai-radio.cc/",
+    "stars": null,
+    "added": "2026-12-17",
+    "id": "mikes-ai-radio-sound-worlds",
+    "title": "Mike’s AI Radio — 17 sound worlds",
+    "url": "https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/issues/5",
+    "source": "github",
+    "category": "web-ui",
+    "author": "@MichaelHein65",
+    "notes": "The GPT-6.3 Astra redesign lets listeners tune in live or browse 17 sound worlds by ear, from short previews to full shows."
   }
 ]
