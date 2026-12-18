@@ -617,6 +617,7 @@ Model watches or listens, then rebuilds or explains.
 
 Sites, UI experiments and app rebuilds.
 
+- [Mike’s AI Radio — 17 sound worlds](https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/issues/5) — The GPT-6.3 Astra redesign lets listeners tune in live or browse 17 sound worlds by ear, from short previews to full shows. **[Listen live](https://ai-radio.cc/)** (@MichaelHein65)
 - [Interactive rebuild of fka.dev](https://x.com/fkadev/status/2131529917980377485) — “GPT-6.3 Astra rebuilt my website, fka.dev. My whole journey from my first computer in 1997 to today, all on one desk. All interactive.” Also says Astra made the video. fka.dev returned 403 to our fetch. **[Live demo](https://fka.dev)** (@fkadev)
 - [Car website plus presentation video](https://x.com/lucasalpes/status/2131532365964947811) — Portuguese: used a car site as an example with a relatively simple prompt, and used GPT-6.3 Astra for the presentation video. (@lucasalpes)
 - [Art-book pattern → coded, interactive bouquet in Luova](https://x.com/paulilaaso/status/2131522591232041444) — “Test-driving GPT-6.3 Astra in Luova. iPhone photo of a 15th-century pattern from an art book → recreated in code → turned into a bouquet → made interactive.” (@paulilaaso)

@@ -12801,5 +12801,17 @@
     "category": "games",
     "author": "cnedwin",
     "notes": "Edwin Chen documents GPT-6.3 Astra (Ultra) for original models, rigs, procedural textures, shaders, title lettering, and UI. The public game was added on 2026-12-15. English showcase: https://cnedwin.github.io/PortedGamesEgret/?lang=en"
+  },
+  {
+    "demo_url": "https://ai-radio.cc/",
+    "stars": null,
+    "added": "2026-12-17",
+    "id": "mikes-ai-radio-sound-worlds",
+    "title": "Mike’s AI Radio — 17 sound worlds",
+    "url": "https://github.com/cheercheung/awesome-gpt-6-3-astra-guide-and-use-cases/issues/5",
+    "source": "github",
+    "category": "web-ui",
+    "author": "@MichaelHein65",
+    "notes": "The GPT-6.3 Astra redesign lets listeners tune in live or browse 17 sound worlds by ear, from short previews to full shows."
   }
 ]
