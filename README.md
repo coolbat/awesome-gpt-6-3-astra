@@ -212,6 +212,8 @@ Playable games and explorable scenes. Grouped by what you do in them.
 
 ### Racing, terrain and strategy
 
+- [EV-LOONG Electric Racing](https://www.linkedin.com/feed/update/urn:li:activity:7539945113184284672/) — Race electric sports cars across seven circuits, watch TV-style broadcasts or capture stills in Photo Mode. The creator describes iterative development with GPT-6.3 Astra in Codex, Blender and Tripo 3D; not a one-prompt game. **[Live demo](https://evloong.crdc95k4nj.chatgpt.site/?lang=en)** (Li Zhen)
+- [EV Loong: Dongchuan Off-Road](https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy) — A 6.89 km Yunnan-inspired off-road course with river crossings and dynamic weather. The creator describes development in several rounds with GPT-6.3 Astra in Codex on Astra Games; a separate game from the road racer. **[Live demo](https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en)** (Li Zhen)
 - [F-Zero style racer in 21 minutes](https://x.com/RedcodeDream/status/2131498459681497367) — “GPT-6.3 Astra just one-shotted an F-Zero style racer in 21 minutes … One prompt, playable build.” (@RedcodeDream)
 - [Game with real-world terrain, vehicle switching and music-synced buildings](https://x.com/PrtkYdv/status/2131494080849072141) — “Made myself a game with real world terrain, vehicle switching, teleportation, dancing buildings on the beats of music with Codex and Mapbox.” Retweeted by @OpenAIDevs. (@PrtkYdv)
 - [Bluevale • Frontier — one-HTML-file RTS](https://news.ycombinator.com/item?id=50859757) — HN comment on the launch thread: “vibecode me a simple game in one html file” test, “GPT-6.3 Astra (Dec 11)” links the playable page. **[Live demo](https://senko.net/vibecode-bench/2026/rts-gpt-6.3-astra.html)** (senko (Hacker News))
