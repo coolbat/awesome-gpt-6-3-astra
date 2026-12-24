@@ -12813,5 +12813,31 @@
     "category": "web-ui",
     "author": "@MichaelHein65",
     "notes": "The GPT-6.3 Astra redesign lets listeners tune in live or browse 17 sound worlds by ear, from short previews to full shows."
+  },
+  {
+    "id": "li-zhen-ev-loong-electric-racing",
+    "title": "EV-LOONG Electric Racing",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539945113184284672/",
+    "demo_url": "https://evloong.crdc95k4nj.chatgpt.site/?lang=en",
+    "description": "Race electric sports cars across seven circuits, watch TV-style broadcasts or capture stills in Photo Mode.",
+    "source": "web",
+    "category": "games",
+    "author": "Li Zhen",
+    "stars": null,
+    "notes": "The creator describes iterative development with GPT-6.3 Astra in Codex, Blender and Tripo 3D; not a one-prompt game.",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "li-zhen-ev-loong-dongchuan-off-road",
+    "title": "EV Loong: Dongchuan Off-Road",
+    "url": "https://astra-games.ycombinator.com/g/ev-loong-dongchuan-off-road-xy",
+    "demo_url": "https://evloong-dongchuan.crdc95k4nj.chatgpt.site/?lang=en",
+    "description": "A 6.89 km Yunnan-inspired off-road course with river crossings and dynamic weather.",
+    "source": "web",
+    "category": "games",
+    "author": "Li Zhen",
+    "stars": null,
+    "notes": "The creator describes development in several rounds with GPT-6.3 Astra in Codex on Astra Games; a separate game from the road racer.",
+    "added": "2026-12-23"
   }
 ]
