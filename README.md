@@ -209,6 +209,7 @@ Playable games and explorable scenes. Grouped by what you do in them.
 - [Letterwake · A postmouse adventure — Three.js pixel sailing game](https://x.com/bestbg_an/status/2131767245223473572) — “I built Letterwake, a Three.js pixel sailing game, with GPT-6.3 Astra High. One agent coded, one reviewed, one played.” Page title “Letterwake · A postmouse adventure”. Post has no media. (@bestbg_an)
 - [烬刃 · 苍穹遗迹 — side-scrolling action RPG in the style of DNF](https://x.com/Nirvana_233/status/2131767701857243574) — “GPT 6.3 Astra仿的DNF”, linking the repo. README title “烬刃 · 苍穹遗迹”: original Chinese side-scrolling action RPG in TypeScript and Phaser 3, local and online co-op. Repo created 13:14 UTC. (@Nirvana_233)
 - [6.3秒の星空 — one-shot game with controller support, 15 stages](https://x.com/septentrion_twx/status/2131768152593924513) — Japanese: “Astra 6.3 でのポン出しゲーム”: controller support and good looks, but little change across 15 stages. Page title “6.3秒の星空”. (@septentrion_twx)
+- [A Kitten’s Way Home](https://github.com/kindwolf-labs/3f343/issues/24) — Guide a kitten through rainy New York, avoiding traffic and managing fear across three timed stages or Endless mode. Human-directed, iterative development with GPT-6.3 Astra. **[Live demo](https://a-kittens-way-home.crdc95k4nj.chatgpt.site/)** (Li Zhen / SoloPup)
 
 ### Racing, terrain and strategy
 

@@ -12839,5 +12839,18 @@
     "stars": null,
     "notes": "The creator describes development in several rounds with GPT-6.3 Astra in Codex on Astra Games; a separate game from the road racer.",
     "added": "2026-12-23"
+  },
+  {
+    "id": "li-zhen-a-kittens-way-home",
+    "title": "A Kitten’s Way Home",
+    "url": "https://github.com/kindwolf-labs/3f343/issues/24",
+    "demo_url": "https://a-kittens-way-home.crdc95k4nj.chatgpt.site/",
+    "description": "Guide a kitten through rainy New York while avoiding traffic and managing fear across three timed stages or Endless mode.",
+    "source": "github",
+    "category": "games",
+    "author": "Li Zhen / SoloPup",
+    "stars": null,
+    "notes": "Human-directed, iterative development with GPT-6.3 Astra, as confirmed by the creator's public submission.",
+    "added": "2026-12-31"
   }
 ]
